@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>West 91 · nouveau site (maquette)</title>
+<meta name="description" content="Restaurant à Aïn Diab : petit déjeuner, burgers, pizzas, sushis et plus.">
+<meta property="og:title" content="West 91 · nouveau site">
+<meta property="og:description" content="Menu, infos et commande directe sur WhatsApp. Maquette préparée pour West 91.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F1B2D;--paper:#17263C;--ink:#F5F1EA;--muted:#A3B3C8;--accent:#E8B04B;--accent2:#4FB3A9;--line:#26384F;
+--fd:'Syne', system-ui, sans-serif;--fb:'Inter', system-ui, sans-serif;--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{font-family:var(--fb);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.demo{position:relative;z-index:30;background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px;letter-spacing:.02em}
+.demo b{color:var(--accent2)}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:12px}
+.logo{font-family:var(--fd);font-size:22px;font-weight:700;text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:18px;align-items:center;font-size:14px}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--fb);padding:13px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:#25D366;color:#fff}.btn-ghost{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+.btn-sm{padding:9px 16px;font-size:13px}
+.hero{max-width:1080px;margin:auto;padding:64px 20px 56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-family:var(--fd);font-size:clamp(44px,8vw,84px);line-height:.98;letter-spacing:-.02em;margin:14px 0 18px;font-weight:700}
+.lead{font-size:18px;color:var(--muted);max-width:30em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.chip{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.mark{aspect-ratio:1;border-radius:50%;background:var(--accent);position:relative;display:grid;place-items:center;overflow:hidden;box-shadow:0 30px 60px -30px var(--accent)}
+.mark::before{content:"";position:absolute;width:62%;height:62%;border-radius:50%;background:var(--accent2);right:-14%;bottom:-14%;opacity:.9}
+.mark::after{content:"";position:absolute;inset:9%;border-radius:50%;border:1.5px dashed color-mix(in srgb,var(--bg) 55%,transparent)}
+.mark span{position:relative;font-family:var(--fd);font-size:clamp(70px,12vw,130px);color:var(--bg);font-weight:700;letter-spacing:-.04em}
+.about{background:var(--paper);border-block:1px solid var(--line)}
+.about .in{max-width:760px;margin:auto;padding:56px 20px;text-align:center}
+.about p{font-family:var(--fd);font-size:clamp(20px,3vw,27px);line-height:1.4}
+.wrap{max-width:1080px;margin:auto;padding:64px 20px}
+h2{font-family:var(--fd);font-size:clamp(32px,5vw,46px);letter-spacing:-.02em;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:26px}
+.tabs{position:sticky;top:64px;z-index:10;display:flex;gap:8px;overflow-x:auto;padding:10px 0;background:var(--bg);scrollbar-width:none}
+.tabs a{white-space:nowrap;text-decoration:none;font-size:14px;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:var(--paper)}
+.tabs a:hover{border-color:var(--ink)}
+.menu-sec{margin-top:34px}
+.menu-sec h3{font-family:var(--fd);font-size:26px;margin-bottom:4px}
+.sec-note{font-size:13px;color:var(--muted);margin-bottom:6px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:14px}
+.item{display:flex;justify-content:space-between;gap:14px;padding:18px;border-radius:var(--r);background:var(--paper);border:1px solid var(--line)}
+.item-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item h4{font-size:17px;font-weight:700}
+.item p{font-size:14px;color:var(--muted);margin-top:4px}
+.itag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--accent) 15%,transparent);color:var(--accent)}
+.item-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:10px}
+.price{font-weight:700;white-space:nowrap}
+.add{width:36px;height:36px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:20px;cursor:pointer;transition:transform .15s}
+.add:active{transform:scale(.88)}.add.ok{background:var(--accent)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-family:var(--fd);font-size:22px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:8px 0;border-bottom:1px dashed var(--line)}td:last-child{text-align:right;color:var(--muted)}
+.contact p{margin-bottom:10px}
+.map{border:0;width:100%;height:100%;min-height:300px;border-radius:var(--r);filter:grayscale(.25)}
+footer{text-align:center;padding:40px 20px 120px;color:var(--muted);font-size:13px}
+.basket{position:fixed;left:50%;bottom:18px;transform:translate(-50%,150%);transition:transform .3s;z-index:40;display:flex;align-items:center;gap:14px;background:var(--ink);color:var(--bg);padding:10px 10px 10px 20px;border-radius:999px;box-shadow:0 20px 40px -12px rgba(0,0,0,.4);max-width:calc(100% - 24px)}
+.basket.show{transform:translate(-50%,0)}
+.basket small{opacity:.7;display:block;font-size:11px}
+.basket button.clear{background:none;border:0;color:var(--bg);opacity:.6;cursor:pointer;font-size:12px;text-decoration:underline}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.mark{max-width:220px;order:-1}.info{grid-template-columns:1fr}nav .hide-m{display:none}.tabs{top:62px}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration proposée à <b>West 91</b> · non officielle · réalisée par Studio Menu Casa</div>
+<header><div class="bar">
+  <a class="logo" href="#">West 91</a>
+  <nav><a class="hide-m" href="#menu">Menu</a><a class="hide-m" href="#infos">Infos</a>
+  <a class="btn btn-wa btn-sm" href="https://wa.me/212660492949" target="_blank">WhatsApp</a></nav>
+</div></header>
+
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Aïn Diab · Casablanca</div>
+    <h1>West 91</h1>
+    <p class="lead">Restaurant à Aïn Diab : petit déjeuner, burgers, pizzas, sushis et plus.</p>
+    <div class="chips"><span class="chip">Ouvert 8h – 1h</span><span class="chip">Service voiturier</span><span class="chip">Sans réservation</span><span class="chip">Petit déjeuner jusqu&#39;à 12h</span></div>
+    <div class="ctas">
+      <a class="btn btn-ghost" href="#menu">Voir le menu</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=West%2091%2091%2C%20boulevard%20Driss%20Slaoui%2C%20A%C3%AFn%20Diab%2C%20Casablanca" target="_blank">Itinéraire</a>
+    </div>
+  </div>
+  <div class="mark" aria-hidden="true"><span>W</span></div>
+</section>
+
+<section class="about"><div class="in"><p>West 91 est un restaurant au 91 boulevard Driss Slaoui à Aïn Diab, ouvert de 8h à 1h avec service voiturier. La carte va des formules petit déjeuner aux burgers, pizzas, sushis, viandes et poissons.</p></div></section>
+
+<section class="wrap" id="menu">
+  <h2>Le menu</h2>
+  <p class="sub">Carte relevée sur leur Instagram, à confirmer. Touchez + pour tester la commande WhatsApp.</p>
+  <div class="tabs"><a href="#sec-0">Formules petit déjeuner 8h à 12h</a><a href="#sec-1">Burgers</a><a href="#sec-2">Pizzas</a></div>
+  
+    <section class="menu-sec" id="sec-0">
+      <h3>Formules petit déjeuner 8h à 12h</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Le Continental</h4></div>
+            <p>Corbeille de viennoiseries, corbeille de pain, beurre, confiture et miel, boisson chaude, jus d&#39;orange ou de carotte</p>
+          </div>
+          <div class="item-side">
+            <span class="price">70 DH</span>
+            <button class="add" data-name="Le Continental" aria-label="Ajouter Le Continental">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Le Beldi</h4></div>
+            <p>Œuf au choix (khlii, shakshouka, jben aux herbes), msemen, batbout, harcha, boisson chaude, jus</p>
+          </div>
+          <div class="item-side">
+            <span class="price">95 DH</span>
+            <button class="add" data-name="Le Beldi" aria-label="Ajouter Le Beldi">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Le Healthy</h4></div>
+            <p>Chia bowl, tartine guacamole avec œuf poché, verrine de fromage, boisson chaude, jus</p>
+          </div>
+          <div class="item-side">
+            <span class="price">130 DH</span>
+            <button class="add" data-name="Le Healthy" aria-label="Ajouter Le Healthy">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Le Teklidi</h4></div>
+            <p>Omelette cumin ou brouillé, corbeille de pain, pain au jben et herbes, verrine de fruits</p>
+          </div>
+          <div class="item-side">
+            <span class="price">90 DH</span>
+            <button class="add" data-name="Le Teklidi" aria-label="Ajouter Le Teklidi">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Le Big Brunchy</h4></div>
+            <p>Omelette 3 choix, corbeille de pain, pancake, verrine de fruits, verrine de fromage</p>
+          </div>
+          <div class="item-side">
+            <span class="price">140 DH</span>
+            <button class="add" data-name="Le Big Brunchy" aria-label="Ajouter Le Big Brunchy">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>French Toast</h4></div>
+            <p>Pain perdu brioché, coulis au chocolat, fruits rouges ou sauce caramel, boisson chaude au choix</p>
+          </div>
+          <div class="item-side">
+            <span class="price">90 DH</span>
+            <button class="add" data-name="French Toast" aria-label="Ajouter French Toast">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="menu-sec" id="sec-1">
+      <h3>Burgers</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Raclette burger</h4></div>
+            <p>Steak de bœuf haché, champignons, crème de truffe, oignons caramélisés, raclette fondue, frites gourmandes</p>
+          </div>
+          <div class="item-side">
+            <span class="price">130 DH</span>
+            <button class="add" data-name="Raclette burger" aria-label="Ajouter Raclette burger">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Smashed burger</h4></div>
+            <p>Double steak de bœuf haché, double cheddar fondu, crunch d&#39;oignons, sauce barbecue, frites gourmandes</p>
+          </div>
+          <div class="item-side">
+            <span class="price">120 DH</span>
+            <button class="add" data-name="Smashed burger" aria-label="Ajouter Smashed burger">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>César burger</h4></div>
+            <p>Poulet crispy, tomate, romaine, parmesan, sauce césar, frites gourmandes</p>
+          </div>
+          <div class="item-side">
+            <span class="price">115 DH</span>
+            <button class="add" data-name="César burger" aria-label="Ajouter César burger">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>House burger</h4></div>
+            <p>Steak de bœuf haché, champignons sautés, oignons caramélisés, sauce cheddar, frites</p>
+          </div>
+          <div class="item-side">
+            <span class="price">135 DH</span>
+            <button class="add" data-name="House burger" aria-label="Ajouter House burger">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Burger avec la côte</h4></div>
+            <p>Viande cuite au Josper, sauce barbecue et cheddar</p>
+          </div>
+          <div class="item-side">
+            <span class="price">130 DH</span>
+            <button class="add" data-name="Burger avec la côte" aria-label="Ajouter Burger avec la côte">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Lobster Roll</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">280 DH</span>
+            <button class="add" data-name="Lobster Roll" aria-label="Ajouter Lobster Roll">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Roll côte de bœuf</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">140 DH</span>
+            <button class="add" data-name="Roll côte de bœuf" aria-label="Ajouter Roll côte de bœuf">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="menu-sec" id="sec-2">
+      <h3>Pizzas</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Pizza margarita</h4></div>
+            <p>Sauce tomate, mozzarella, basilic</p>
+          </div>
+          <div class="item-side">
+            <span class="price">95 DH</span>
+            <button class="add" data-name="Pizza margarita" aria-label="Ajouter Pizza margarita">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Pizza 7 fromages</h4></div>
+            <p>Fromage bleu, mozzarella, edam, cheddar, parmesan</p>
+          </div>
+          <div class="item-side">
+            <span class="price">115 DH</span>
+            <button class="add" data-name="Pizza 7 fromages" aria-label="Ajouter Pizza 7 fromages">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Pizza carbonara</h4></div>
+            <p>Jambon de bœuf fumé, œuf, crème de parmesan, stracciatella</p>
+          </div>
+          <div class="item-side">
+            <span class="price">139 DH</span>
+            <button class="add" data-name="Pizza carbonara" aria-label="Ajouter Pizza carbonara">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Pizza pepperoni</h4></div>
+            <p>Sauce tomate, mozzarella, pepperoni, tomates cerises, origan</p>
+          </div>
+          <div class="item-side">
+            <span class="price">145 DH</span>
+            <button class="add" data-name="Pizza pepperoni" aria-label="Ajouter Pizza pepperoni">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Pizza pescada</h4></div>
+            <p>Calamars, gambas, crème parmesan, mozzarella, pesto</p>
+          </div>
+          <div class="item-side">
+            <span class="price">145 DH</span>
+            <button class="add" data-name="Pizza pescada" aria-label="Ajouter Pizza pescada">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Pizza à la truffe</h4></div>
+            <p>Champignons, crème de truffes, huile à la truffe, crème parmesan</p>
+          </div>
+          <div class="item-side">
+            <span class="price">155 DH</span>
+            <button class="add" data-name="Pizza à la truffe" aria-label="Ajouter Pizza à la truffe">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Pizza stracciatella</h4></div>
+            <p>Stracciatella, tomates cerises, roquette, basilic, avocat, pesto</p>
+          </div>
+          <div class="item-side">
+            <span class="price">155 DH</span>
+            <button class="add" data-name="Pizza stracciatella" aria-label="Ajouter Pizza stracciatella">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Pizza salmon</h4></div>
+            <p>Saumon fumé, stracciatella, avocat, tomates cerises, roquette</p>
+          </div>
+          <div class="item-side">
+            <span class="price">159 DH</span>
+            <button class="add" data-name="Pizza salmon" aria-label="Ajouter Pizza salmon">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Camembert pizza</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">180 DH</span>
+            <button class="add" data-name="Camembert pizza" aria-label="Ajouter Camembert pizza">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+</section>
+
+<section class="wrap" id="infos">
+  <h2>Nous trouver</h2>
+  <p class="sub">91, boulevard Driss Slaoui, Aïn Diab, Casablanca</p>
+  <div class="info">
+    <div style="display:grid;gap:20px">
+      <div class="card"><h3>Horaires</h3><table><tr><td>Tous les jours</td><td>8h – 1h</td></tr></table></div>
+      <div class="card contact"><h3>Contact</h3>
+        <p>📞 <a href="tel:+212660492949">+212 6 60 49 29 49</a></p>
+        
+        
+        <p>Instagram: <a href="https://www.instagram.com/west91.casablanca/" target="_blank">West 91</a></p>
+        
+        <div class="ctas" style="margin-top:16px"><a class="btn btn-wa btn-sm" href="https://wa.me/212660492949" target="_blank">Écrire sur WhatsApp</a><a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=West%2091%2091%2C%20boulevard%20Driss%20Slaoui%2C%20A%C3%AFn%20Diab%2C%20Casablanca" target="_blank">Ouvrir dans Maps</a></div>
+      </div>
+    </div>
+    <iframe class="map" src="https://maps.google.com/maps?q=West%2091%2C%2091%2C%20boulevard%20Driss%20Slaoui%2C%20A%C3%AFn%20Diab%2C%20Casablanca&z=16&output=embed" loading="lazy" title="Carte"></iframe>
+  </div>
+</section>
+</main>
+<footer>© 2026 West 91 · Site réalisé par Studio Menu Casa</footer>
+
+<div class="basket" id="basket"><div><b id="bcount"></b><small id="blist"></small></div>
+<button class="clear" id="bclear">vider</button>
+<a class="btn btn-wa btn-sm" id="bsend" target="_blank">Commander sur WhatsApp</a></div>
+<script>
+const WA="212660492949", NAME="West 91";
+const cart={};
+const $=id=>document.getElementById(id);
+function render(){
+  const names=Object.keys(cart), n=names.reduce((a,k)=>a+cart[k],0);
+  if(!$('basket'))return;
+  $('basket').classList.toggle('show',n>0);
+  $('bcount').textContent=n+' article'+(n>1?'s':'');
+  $('blist').textContent=names.map(k=>cart[k]+'× '+k).join(', ').slice(0,60);
+  const msg='Bonjour '+NAME+' ! Je voudrais commander :\n'+names.map(k=>'• '+cart[k]+' × '+k).join('\n')+'\n\nMerci !';
+  $('bsend').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+}
+document.querySelectorAll('.add').forEach(b=>b.onclick=()=>{
+  const k=b.dataset.name;cart[k]=(cart[k]||0)+1;b.textContent=cart[k];b.classList.add('ok');render();
+});
+if($('bclear'))$('bclear').onclick=()=>{for(const k in cart)delete cart[k];document.querySelectorAll('.add').forEach(b=>{b.textContent='+';b.classList.remove('ok')});render();};
+</script>
+</body>
+</html>
