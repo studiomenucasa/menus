@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Homu Casablanca · nouveau site (maquette)</title>
+<meta name="description" content="Restaurant de cuisine asiatique gastronomique : sushis, uramaki, nigiri et soupes.">
+<meta property="og:title" content="Homu Casablanca · nouveau site">
+<meta property="og:description" content="Menu, infos et commande directe sur WhatsApp. Maquette préparée pour Homu Casablanca.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111111;--paper:#1A1A1A;--ink:#F2EDE4;--muted:#A59F94;--accent:#C9A24B;--accent2:#8E2A2A;--line:#2B2B2B;
+--fd:'Cormorant Garamond', Georgia, serif;--fb:'Montserrat', system-ui, sans-serif;--r:2px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{font-family:var(--fb);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.demo{position:relative;z-index:30;background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:7px 14px;letter-spacing:.02em}
+.demo b{color:var(--accent2)}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:12px}
+.logo{font-family:var(--fd);font-size:22px;font-weight:700;text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:18px;align-items:center;font-size:14px}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--fb);padding:13px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:#25D366;color:#fff}.btn-ghost{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+.btn-sm{padding:9px 16px;font-size:13px}
+.hero{max-width:1080px;margin:auto;padding:64px 20px 56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-family:var(--fd);font-size:clamp(44px,8vw,84px);line-height:.98;letter-spacing:-.02em;margin:14px 0 18px;font-weight:700}
+.lead{font-size:18px;color:var(--muted);max-width:30em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.chip{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.mark{aspect-ratio:1;border-radius:50%;background:var(--accent);position:relative;display:grid;place-items:center;overflow:hidden;box-shadow:0 30px 60px -30px var(--accent)}
+.mark::before{content:"";position:absolute;width:62%;height:62%;border-radius:50%;background:var(--accent2);right:-14%;bottom:-14%;opacity:.9}
+.mark::after{content:"";position:absolute;inset:9%;border-radius:50%;border:1.5px dashed color-mix(in srgb,var(--bg) 55%,transparent)}
+.mark span{position:relative;font-family:var(--fd);font-size:clamp(70px,12vw,130px);color:var(--bg);font-weight:700;letter-spacing:-.04em}
+.about{background:var(--paper);border-block:1px solid var(--line)}
+.about .in{max-width:760px;margin:auto;padding:56px 20px;text-align:center}
+.about p{font-family:var(--fd);font-size:clamp(20px,3vw,27px);line-height:1.4}
+.wrap{max-width:1080px;margin:auto;padding:64px 20px}
+h2{font-family:var(--fd);font-size:clamp(32px,5vw,46px);letter-spacing:-.02em;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:26px}
+.tabs{position:sticky;top:64px;z-index:10;display:flex;gap:8px;overflow-x:auto;padding:10px 0;background:var(--bg);scrollbar-width:none}
+.tabs a{white-space:nowrap;text-decoration:none;font-size:14px;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:var(--paper)}
+.tabs a:hover{border-color:var(--ink)}
+.menu-sec{margin-top:34px}
+.menu-sec h3{font-family:var(--fd);font-size:26px;margin-bottom:4px}
+.sec-note{font-size:13px;color:var(--muted);margin-bottom:6px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:14px}
+.item{display:flex;justify-content:space-between;gap:14px;padding:18px;border-radius:var(--r);background:var(--paper);border:1px solid var(--line)}
+.item-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item h4{font-size:17px;font-weight:700}
+.item p{font-size:14px;color:var(--muted);margin-top:4px}
+.itag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--accent) 15%,transparent);color:var(--accent)}
+.item-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:10px}
+.price{font-weight:700;white-space:nowrap}
+.add{width:36px;height:36px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:20px;cursor:pointer;transition:transform .15s}
+.add:active{transform:scale(.88)}.add.ok{background:var(--accent)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-family:var(--fd);font-size:22px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:8px 0;border-bottom:1px dashed var(--line)}td:last-child{text-align:right;color:var(--muted)}
+.contact p{margin-bottom:10px}
+.map{border:0;width:100%;height:100%;min-height:300px;border-radius:var(--r);filter:grayscale(.25)}
+footer{text-align:center;padding:40px 20px 120px;color:var(--muted);font-size:13px}
+.basket{position:fixed;left:50%;bottom:18px;transform:translate(-50%,150%);transition:transform .3s;z-index:40;display:flex;align-items:center;gap:14px;background:var(--ink);color:var(--bg);padding:10px 10px 10px 20px;border-radius:999px;box-shadow:0 20px 40px -12px rgba(0,0,0,.4);max-width:calc(100% - 24px)}
+.basket.show{transform:translate(-50%,0)}
+.basket small{opacity:.7;display:block;font-size:11px}
+.basket button.clear{background:none;border:0;color:var(--bg);opacity:.6;cursor:pointer;font-size:12px;text-decoration:underline}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.mark{max-width:220px;order:-1}.info{grid-template-columns:1fr}nav .hide-m{display:none}.tabs{top:62px}}
+.mark.photo{background-size:cover;background-position:center;box-shadow:none}.mark.photo::before,.mark.photo::after,.mark.photo span{display:none}
+/* layout: bold */
+.lay-bold .hero{max-width:none;grid-template-columns:1fr;background:var(--accent);color:var(--bg);text-align:center;padding:72px 20px 64px;justify-items:center}
+.lay-bold .hero>div{max-width:760px}.lay-bold .eyebrow{color:var(--bg);opacity:.75}
+.lay-bold .lead{color:color-mix(in srgb,var(--bg) 85%,transparent);margin:auto}
+.lay-bold .chips{justify-content:center}.lay-bold .chip{background:transparent;border-color:color-mix(in srgb,var(--bg) 45%,transparent);color:var(--bg)}
+.lay-bold .ctas{justify-content:center}.lay-bold .hero .btn-ghost{border-color:var(--bg);color:var(--bg)}
+.lay-bold .mark{display:none}.lay-bold .about{background:var(--bg);border:0}
+.lay-bold .items{grid-template-columns:1fr;gap:0}
+.lay-bold .item{background:transparent;border:0;border-bottom:1px dotted var(--ink);border-radius:0;padding:16px 0}
+.lay-bold .tabs a{border:0;background:transparent;border-bottom:2px solid var(--line);border-radius:0}.lay-bold .tabs a:hover{border-color:var(--accent)}
+/* layout: editorial */
+.lay-editorial .hero{grid-template-columns:1fr;padding:56px 20px 40px;border-bottom:1px solid var(--ink)}
+.lay-editorial h1{font-style:italic;font-size:clamp(54px,11vw,120px)}.lay-editorial .mark{display:none}
+.lay-editorial .about{background:transparent;border:0}.lay-editorial .about .in{text-align:left;max-width:1080px;padding:32px 20px}
+.lay-editorial .items{grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 40px}
+.lay-editorial .item{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:16px 0}
+.lay-editorial .tabs a{border-radius:0;background:transparent;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.lay-editorial .card{background:transparent;border-radius:0;border-color:var(--ink)}.lay-editorial .btn,.lay-editorial .add{border-radius:0}
+/* layout: cards */
+.lay-cards .hero{grid-template-columns:1fr;padding:28px 20px 12px;gap:18px}
+.lay-cards .mark{order:-1;border-radius:var(--r);aspect-ratio:16/7;max-width:none;width:100%;background:linear-gradient(135deg,var(--accent),var(--accent2))}.lay-cards .mark::before,.lay-cards .mark::after{display:none}.lay-cards .mark span{font-size:clamp(50px,9vw,90px)}
+.lay-cards .about{background:transparent;border:0}.lay-cards .about .in{text-align:left;padding:8px 20px 24px}
+.lay-cards .about p{font-family:var(--fb);font-size:16px;color:var(--muted)}
+.lay-cards .items{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.lay-cards .item{flex-direction:column;border-radius:calc(var(--r) + 6px);box-shadow:0 8px 24px -16px rgba(0,0,0,.3)}
+.lay-cards .item-side{flex-direction:row;align-items:center;width:100%}.lay-cards .price{font-size:18px;color:var(--accent)}
+.lay-cards .tabs a{background:var(--ink);color:var(--bg);border:0}
+</style>
+</head>
+<body class="lay-editorial">
+<div class="demo">Maquette de démonstration proposée à <b>Homu Casablanca</b> · non officielle · réalisée par Studio Menu Casa</div>
+<header><div class="bar">
+  <a class="logo" href="#">Homu Casablanca</a>
+  <nav><a class="hide-m" href="#menu">Menu</a><a class="hide-m" href="#infos">Infos</a>
+  <a class="btn btn-wa btn-sm" href="https://wa.me/212616981566" target="_blank">WhatsApp</a></nav>
+</div></header>
+
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Anfa · Casablanca</div>
+    <h1>Homu Casablanca</h1>
+    <p class="lead">Restaurant de cuisine asiatique gastronomique : sushis, uramaki, nigiri et soupes.</p>
+    <div class="chips"><span class="chip">Asian fusion</span><span class="chip">Cuisine gastronomique</span><span class="chip">Sushis</span><span class="chip">Anfa</span></div>
+    <div class="ctas">
+      <a class="btn btn-ghost" href="#menu">Voir le menu</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Homu%20Casablanca%2033%20Avenue%20de%20Nice%2C%20Anfa%20Sup%C3%A9rieur%2C%20Casablanca" target="_blank">Itinéraire</a>
+    </div>
+  </div>
+  <div class="mark" aria-hidden="true"><span>HC</span></div>
+</section>
+
+<section class="about"><div class="in"><p>Homu est un restaurant de cuisine asiatique gastronomique au 33 avenue de Nice, à Anfa Supérieur. La carte va des entrées chaudes et soupes aux uramaki, nigiri et gunkan.</p></div></section>
+
+<section class="wrap" id="menu">
+  <h2>Le menu</h2>
+  <p class="sub">Carte relevée sur leur Instagram, à confirmer. Touchez + pour tester la commande WhatsApp.</p>
+  <div class="tabs"><a href="#sec-0">Entrées chaudes</a><a href="#sec-1">Soupes</a><a href="#sec-2">Uramaki (8 pièces)</a><a href="#sec-3">Maki roll</a><a href="#sec-4">Nigiri (2 pièces)</a><a href="#sec-5">Gunkan (2 pièces)</a></div>
+  
+    <section class="menu-sec" id="sec-0">
+      <h3>Entrées chaudes</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Edamame</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">80 DH</span>
+            <button class="add" data-name="Edamame" aria-label="Ajouter Edamame">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Rouleaux de Printemps</h4></div>
+            <p>Légumes de saison et shiitake</p>
+          </div>
+          <div class="item-side">
+            <span class="price">80 DH</span>
+            <button class="add" data-name="Rouleaux de Printemps" aria-label="Ajouter Rouleaux de Printemps">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Rouleaux de Wagyu</h4></div>
+            <p>Bœuf wagyu</p>
+          </div>
+          <div class="item-side">
+            <span class="price">160 DH</span>
+            <button class="add" data-name="Rouleaux de Wagyu" aria-label="Ajouter Rouleaux de Wagyu">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Boulettes de Crevette (5 pièces)</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">130 DH</span>
+            <button class="add" data-name="Boulettes de Crevette (5 pièces)" aria-label="Ajouter Boulettes de Crevette (5 pièces)">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="menu-sec" id="sec-1">
+      <h3>Soupes</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Miso Shiro</h4></div>
+            <p>Soupe miso : tofu, algue et ciboulette</p>
+          </div>
+          <div class="item-side">
+            <span class="price">50 DH</span>
+            <button class="add" data-name="Miso Shiro" aria-label="Ajouter Miso Shiro">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Osumashi</h4></div>
+            <p>Soupe japonaise : chair de crabe, crevettes, loup bar, œuf, algues et légumes</p>
+          </div>
+          <div class="item-side">
+            <span class="price">100 DH</span>
+            <button class="add" data-name="Osumashi" aria-label="Ajouter Osumashi">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="menu-sec" id="sec-2">
+      <h3>Uramaki (8 pièces)</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Homu Roll</h4></div>
+            <p>Tartare de saumon, avocat, sauce flambée et pistache</p>
+          </div>
+          <div class="item-side">
+            <span class="price">180 DH</span>
+            <button class="add" data-name="Homu Roll" aria-label="Ajouter Homu Roll">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Ebiten Roll</h4></div>
+            <p>Tempura de gambas, mayonnaise et chips</p>
+          </div>
+          <div class="item-side">
+            <span class="price">150 DH</span>
+            <button class="add" data-name="Ebiten Roll" aria-label="Ajouter Ebiten Roll">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Foie Gras Roll</h4></div>
+            <p>Loup bar, avocat et foie gras</p>
+          </div>
+          <div class="item-side">
+            <span class="price">180 DH</span>
+            <button class="add" data-name="Foie Gras Roll" aria-label="Ajouter Foie Gras Roll">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>California Gold</h4></div>
+            <p>Chair de crabe, avocat, mayonnaise épicée, feuille d&#39;or comestible et ikura</p>
+          </div>
+          <div class="item-side">
+            <span class="price">150 DH</span>
+            <button class="add" data-name="California Gold" aria-label="Ajouter California Gold">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="menu-sec" id="sec-3">
+      <h3>Maki roll</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Saumon</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">120 DH</span>
+            <button class="add" data-name="Saumon (Maki roll)" aria-label="Ajouter Saumon">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Prunes</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">100 DH</span>
+            <button class="add" data-name="Prunes" aria-label="Ajouter Prunes">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Dorade et ciboulette</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">120 DH</span>
+            <button class="add" data-name="Dorade et ciboulette" aria-label="Ajouter Dorade et ciboulette">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="menu-sec" id="sec-4">
+      <h3>Nigiri (2 pièces)</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Saumon</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">60 DH</span>
+            <button class="add" data-name="Saumon (Nigiri (2 pièces))" aria-label="Ajouter Saumon">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Thon</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">60 DH</span>
+            <button class="add" data-name="Thon (Nigiri (2 pièces))" aria-label="Ajouter Thon">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Ebi</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">50 DH</span>
+            <button class="add" data-name="Ebi" aria-label="Ajouter Ebi">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Loup Bar</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">60 DH</span>
+            <button class="add" data-name="Loup Bar" aria-label="Ajouter Loup Bar">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Poulpe</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">50 DH</span>
+            <button class="add" data-name="Poulpe" aria-label="Ajouter Poulpe">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="menu-sec" id="sec-5">
+      <h3>Gunkan (2 pièces)</h3>
+      
+      <div class="items">
+        
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Saumon</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">70 DH</span>
+            <button class="add" data-name="Saumon (Gunkan (2 pièces))" aria-label="Ajouter Saumon">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Thon</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">70 DH</span>
+            <button class="add" data-name="Thon (Gunkan (2 pièces))" aria-label="Ajouter Thon">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Saumon Ebi</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">70 DH</span>
+            <button class="add" data-name="Saumon Ebi" aria-label="Ajouter Saumon Ebi">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Saumon et crevette</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">80 DH</span>
+            <button class="add" data-name="Saumon et crevette" aria-label="Ajouter Saumon et crevette">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Saumon flambé</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">70 DH</span>
+            <button class="add" data-name="Saumon flambé" aria-label="Ajouter Saumon flambé">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Ikura – œufs de Saumon</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">80 DH</span>
+            <button class="add" data-name="Ikura – œufs de Saumon" aria-label="Ajouter Ikura – œufs de Saumon">+</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-txt">
+            <div class="item-top"><h4>Thon et chair de crabe</h4></div>
+            
+          </div>
+          <div class="item-side">
+            <span class="price">70 DH</span>
+            <button class="add" data-name="Thon et chair de crabe" aria-label="Ajouter Thon et chair de crabe">+</button>
+          </div>
+        </article>
+      </div>
+    </section>
+</section>
+
+<section class="wrap" id="infos">
+  <h2>Nous trouver</h2>
+  <p class="sub">33 Avenue de Nice, Anfa Supérieur, Casablanca</p>
+  <div class="info">
+    <div style="display:grid;gap:20px">
+      
+      <div class="card contact"><h3>Contact</h3>
+        <p>📞 <a href="tel:+212616981566">+212 6 16 98 15 66</a></p>
+        
+        
+        <p>Instagram: <a href="https://www.instagram.com/homu_casablancaofficial/" target="_blank">Homu Casablanca</a></p>
+        
+        <div class="ctas" style="margin-top:16px"><a class="btn btn-wa btn-sm" href="https://wa.me/212616981566" target="_blank">Écrire sur WhatsApp</a><a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=Homu%20Casablanca%2033%20Avenue%20de%20Nice%2C%20Anfa%20Sup%C3%A9rieur%2C%20Casablanca" target="_blank">Ouvrir dans Maps</a></div>
+      </div>
+    </div>
+    <iframe class="map" src="https://maps.google.com/maps?q=Homu%20Casablanca%2C%2033%20Avenue%20de%20Nice%2C%20Anfa%20Sup%C3%A9rieur%2C%20Casablanca&z=16&output=embed" loading="lazy" title="Carte"></iframe>
+  </div>
+</section>
+</main>
+<footer>© 2026 Homu Casablanca · Site réalisé par Studio Menu Casa</footer>
+
+<div class="basket" id="basket"><div><b id="bcount"></b><small id="blist"></small></div>
+<button class="clear" id="bclear">vider</button>
+<a class="btn btn-wa btn-sm" id="bsend" target="_blank">Commander sur WhatsApp</a></div>
+<script>
+const WA="212616981566", NAME="Homu Casablanca";
+const cart={};
+const $=id=>document.getElementById(id);
+function render(){
+  const names=Object.keys(cart), n=names.reduce((a,k)=>a+cart[k],0);
+  if(!$('basket'))return;
+  $('basket').classList.toggle('show',n>0);
+  $('bcount').textContent=n+' article'+(n>1?'s':'');
+  $('blist').textContent=names.map(k=>cart[k]+'× '+k).join(', ').slice(0,60);
+  const msg='Bonjour '+NAME+' ! Je voudrais commander :\n'+names.map(k=>'• '+cart[k]+' × '+k).join('\n')+'\n\nMerci !';
+  $('bsend').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+}
+document.querySelectorAll('.add').forEach(b=>b.onclick=()=>{
+  const k=b.dataset.name;cart[k]=(cart[k]||0)+1;b.textContent=cart[k];b.classList.add('ok');render();
+});
+if($('bclear'))$('bclear').onclick=()=>{for(const k in cart)delete cart[k];document.querySelectorAll('.add').forEach(b=>{b.textContent='+';b.classList.remove('ok')});render();};
+</script>
+</body>
+</html>
